@@ -1,0 +1,62 @@
+body {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: "Courier New", Courier, monospace;
+  padding: 40px;
+}
+
+h3 {
+  font-weight: normal;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.users-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.user-card {
+  border: 1px solid #ffffff;
+  padding: 15px;
+  width: 220px;
+}
+
+.user-card h1,
+.user-card p {
+  font-size: 15px;
+  font-weight: normal;
+  margin: 0 0 10px 0;
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  width: 220px;
+  outline: none;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+button:hover {
+  text-decoration: underline;
+}
